@@ -1,0 +1,22 @@
+{
+  "name": "desktop-app",
+  "version": "1.0.0",
+  "description": "Your AI plans, builds, tests and ships an app that works offline, and that other people's AI can use.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "homepage": "https://mbai-group.com/open-source",
+  "repository": "https://github.com/mohanadbarakattt/desktop-app-skills",
+  "license": "MIT",
+  "keywords": [
+    "desktop-app",
+    "electron",
+    "offline-first",
+    "installer",
+    "mcp",
+    "open-source-licensing",
+    "claude-skills",
+    "claude-code",
+    "agent-skills"
+  ]
+}

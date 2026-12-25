@@ -1,0 +1,14 @@
+{
+  "name": "desktop-app-skills",
+  "owner": {
+    "name": "Mohanad Barakat"
+  },
+  "description": "Your AI plans, builds, tests and ships an app that works offline, and that other people's AI can use.",
+  "plugins": [
+    {
+      "name": "desktop-app",
+      "source": "./",
+      "description": "Your AI plans, builds, tests and ships an app that works offline, and that other people's AI can use."
+    }
+  ]
+}
